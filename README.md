@@ -2,7 +2,7 @@
 
 A Flask web application to automate the extraction and calculation of academic grades from `.txt` files.
 
-**Live Application:** [http://ocdalpha.pythonanywhere.com/]
+**Live Application:** https://grade-sheet-extractor.vercel.app/
 
 ## Key Features
 
